@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Nunito+Sans:wght@300;400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #FAFAF7;
+  --color-bg-secondary: #F0EBE3;
+  --color-text-primary: #1A1A18;
+  --color-accent: #C4907C;
+  --color-accent-secondary: #8A9A7B;
+  --color-bg-product: #F2F0ED;
+  
+  --font-sans: "Nunito Sans", sans-serif;
+  --font-heading: "Jost", sans-serif;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Hide scrollbar for horizontal scroll areas */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
